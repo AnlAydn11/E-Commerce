@@ -1,16 +1,16 @@
 # Mini E-Commerce New
 
-Bu proje Vite + React ile yazilmis sifirdan kurulmus basit bir mini e-ticaret arayuzudur.
+Bu proje Vite + React ile yazılmış sıfırdan kurulmuş basit bir mini e-ticaret arayüzüdür.
 
-Uygulamada sunlar var:
+Uygulamada şunlar var:
 
-- Urun listesi
+- Ürün listesi
 - Sepete ekleme
-- Adet artirma ve azaltma
-- Ara toplam, kargo ve genel toplam hesabi
-- Mobil uyumlu tek sayfa arayuz
+- Adet arttırma ve azaltma
+- Ara toplam, kargo ve genel toplam hesabı
+- Mobil uyumlu tek sayfa arayüz
 
-## Projeyi calistirma
+## Projeyi Çalıştırma
 
 Proje klasorune girin:
 
@@ -24,19 +24,19 @@ Gerekirse paketleri kurun:
 npm install
 ```
 
-Gelistirme sunucusunu baslatin:
+Gelistirme sunucusunu başlatın:
 
 ```bash
 npm run dev
 ```
 
-Terminal size yerel adres verecek. Genelde su olur:
+Terminal size yerel adres verecek. Genelde şu olur:
 
 ```bash
 http://localhost:5173
 ```
 
-Bu adresi tarayicida acinca uygulama calisir.
+Bu adresi tarayıcıda açınca uygulama çalışır.
 
 ## Uretim derlemesi
 
@@ -46,7 +46,7 @@ Derleme almak icin:
 npm run build
 ```
 
-On izleme icin:
+Ön izleme için:
 
 ```bash
 npm run preview
